@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>БILДLΞ | Creative Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap');
+        
+        body { font-family: 'Space Grotesk', sans-serif; background-color: #050505; }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.07);
+            border-color: #3b82f6;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #22d3ee, #60a5fa);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 3s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        .floating { animation: floating 3s ease-in-out infinite; }
+        @keyframes floating {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+    </style>
+</head>
+<body class="text-slate-200 overflow-x-hidden">
+
+    <div class="fixed top-0 left-0 w-full h-full -z-10 overflow-hidden">
+        <div class="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-blue-600/20 rounded-full blur-[120px]"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-cyan-600/10 rounded-full blur-[120px]"></div>
+    </div>
+
+    <nav class="p-8 flex justify-between items-center max-w-7xl mx-auto">
+        <div class="text-2xl font-bold tracking-tighter text-white">Б<span class="text-blue-500">.</span></div>
+        <a href="https://t.me/Bilal_Cipher" class="glass-card px-6 py-2 text-sm font-medium hover:text-white transition">Get in Touch</a>
+    </nav>
+
+    <main class="min-h-[80vh] flex flex-col justify-center items-center text-center px-6">
+        <div class="mb-4 inline-block px-4 py-1 glass-card text-xs font-bold uppercase tracking-widest text-blue-400">
+            Based in Ethiopia
+        </div>
+        <h1 class="text-6xl md:text-8xl font-black mb-6 tracking-tighter text-white leading-none">
+            Digital <br> <span class="gradient-text italic">Innovator</span>
+        </h1>
+        <p class="max-w-xl text-lg text-slate-400 mb-10 leading-relaxed font-light">
+            Crafting seamless <span class="text-white">Web Experiences</span> and high-performance <span class="text-white">Telegram Bots</span> for the modern world.
+        </p>
+        <div class="flex gap-4">
+            <a href="#projects" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold transition-all hover:scale-105 active:scale-95">View Projects</a>
+            <a href="https://t.me/Bilal_Cipher" class="glass-card px-8 py-4 rounded-full font-bold hover:bg-white/5 transition-all">My Bot</a>
+        </div>
+    </main>
+
+    <section id="projects" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="flex items-center gap-4 mb-16">
+            <h2 class="text-3xl font-bold text-white uppercase tracking-tighter italic">Selected Craft</h2>
+            <div class="h-[1px] flex-1 bg-white/10"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="glass-card p-10 relative group overflow-hidden">
+                <div class="absolute -right-10 -top-10 w-40 h-40 bg-blue-600/10 rounded-full blur-3xl group-hover:bg-blue-600/30 transition-all"></div>
+                <span class="text-blue-500 font-bold text-sm mb-4 block">01 / WEB DEV</span>
+                <h3 class="text-3xl font-bold text-white mb-4">Web Architect</h3>
+                <p class="text-slate-400 font-light mb-8">Building scalable, responsive, and SEO-friendly websites using the latest tech stacks.</p>
+                <div class="flex gap-2">
+                    <span class="text-[10px] bg-white/5 px-3 py-1 rounded-full border border-white/10">Next.js</span>
+                    <span class="text-[10px] bg-white/5 px-3 py-1 rounded-full border border-white/10">Tailwind</span>
+                </div>
+            </div>
+
+            <div class="glass-card p-10 relative group overflow-hidden">
+                <div class="absolute -right-10 -top-10 w-40 h-40 bg-cyan-600/10 rounded-full blur-3xl group-hover:bg-cyan-600/30 transition-all"></div>
+                <span class="text-cyan-500 font-bold text-sm mb-4 block">02 / AUTOMATION</span>
+                <h3 class="text-3xl font-bold text-white mb-4">Bot Engineering</h3>
+                <p class="text-slate-400 font-light mb-8">Creating intelligent Telegram bots with deep API integrations and custom logic flows.</p>
+                <div class="flex gap-2">
+                    <span class="text-[10px] bg-white/5 px-3 py-1 rounded-full border border-white/10">Python</span>
+                    <span class="text-[10px] bg-white/5 px-3 py-1 rounded-full border border-white/10">Node.js</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center px-6">
+        <h2 class="text-4xl font-bold text-white mb-6 tracking-tighter">Let's create something <br> <span class="text-blue-500 italic uppercase">Extraordinary</span></h2>
+        <p class="text-slate-500 mb-10 tracking-widest uppercase text-xs">Reach out to БILДLΞ</p>
+        <div class="flex justify-center gap-8 text-2xl">
+            <a href="https://t.me/Bilal_Cipher" class="text-slate-400 hover:text-blue-500 transition-colors"><i class="fab fa-telegram"></i></a>
+            <a href="#" class="text-slate-400 hover:text-white transition-colors"><i class="fab fa-github"></i></a>
+        </div>
+        <p class="mt-20 text-[10px] text-slate-700 tracking-[0.4em] uppercase font-bold italic">© 2026 Crafted by БILДLΞ</p>
+    </footer>
+
+</body>
+</html>
